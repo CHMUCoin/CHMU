@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$CHMU | Chelsea x Man U Coin</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url("images/background.jpeg") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Dark overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.75); /* keeps text visible */
+      z-index: 0;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgba(0, 0, 0, 0.85);
+      position: relative;
+      z-index: 1;
+    }
+
+    header img {
+      width: 80px;
+      height: auto;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: gold;
+    }
+
+    /* Title (White + Black Outline) */
+    h1 {
+      margin-top: 20px;
+      font-size: 55px;              /* Bigger */
+      letter-spacing: 3px;
+      font-weight: 900;             /* Max bold */
+      color: #ffffff;               /* Pure white */
+      position: relative;
+      z-index: 1;
+      text-shadow: 
+        -3px -3px 5px #000,         /* Black outline top-left */
+        3px -3px 5px #000,          /* Black outline top-right */
+        -3px 3px 5px #000,          /* Black outline bottom-left */
+        3px 3px 5px #000;           /* Black outline bottom-right */
+    }
+
+    /* Rotating Logos */
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      margin: 60px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .rotating-logo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      animation: spin 12s linear infinite, pulse 3s ease-in-out infinite;
+      box-shadow: 0 0 30px 10px rgba(255, 215, 0, 0.6);
+      transition: transform 0.3s;
+    }
+
+    .rotating-logo:hover {
+      transform: scale(1.2) rotate(15deg);
+      box-shadow: 0 0 40px 15px rgba(0, 200, 255, 0.8);
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      color: gold;
+      font-weight: bold;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+      line-height: 1.6;
+      font-weight: bold;
+    }
+
+    /* Community Buttons */
+    .community a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 22px;
+      background: #1da1f2;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .community a.telegram {
+      background: #0088cc;
+    }
+
+    .community a:hover {
+      transform: scale(1.1);
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.85);
+      position: relative;
+      z-index: 1;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 14px;
+      color: #aaa;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="images/logo.jpeg" alt="$CHMU Logo">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#community">Community</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+  </header>
+
+  <!-- Title -->
+  <h1>$CHMU – Chelsea x Man U Coin</h1>
+
+  <!-- Rotating Logos -->
+  <div class="logo-container">
+    <img src="images/chelsea.jpeg" alt="Chelsea Logo" class="rotating-logo">
+    <img src="images/manu.jpeg" alt="Man U Logo" class="rotating-logo">
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About $CHMU</h2>
+    <p>
+      $CHMU (Chelsea x Man U Coin) is a hype-driven meme token inspired by two of the biggest clubs in football history. 
+      Just like the rivalry on the pitch, $CHMU represents passion, energy, and community spirit. 
+      Holders are not just investors — they are fans united in crypto culture.
+    </p>
+  </section>
+
+  <!-- Community -->
+  <section id="community" class="community">
+    <h2>Join the Community</h2>
+    <a href="https://x.com/ChelseaManuc" target="_blank">Twitter</a>
+    <a href="https://t.me/Chelsea_manucoin" class="telegram" target="_blank">Telegram</a>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="roadmap">
+    <h2>Roadmap</h2>
+    <p>
+      🚀 Q1: Token launch & community building<br>
+      ⚡ Q2: Listings & partnerships<br>
+      🌍 Q3: Marketing & global exposure<br>
+      🏆 Q4: Utility release & fan integration
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 $CHMU | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
